@@ -4,6 +4,9 @@ import SessionList from './components/SessionList';
 import SpeakerCard from './components/SpeakerCard';
 import './styles/App.css';
 
+function App () {
+
+  
           const speakers = [
             {
               id: 1,
@@ -35,7 +38,6 @@ import './styles/App.css';
             }
           ];
 
-function App () {
   return (
     <>
     <div>
