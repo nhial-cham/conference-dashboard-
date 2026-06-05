@@ -1,5 +1,6 @@
 import AttendeeList from './components/AttendeeList';
 import Header from './components/Header';
+import './styles/App.css';
 
 function App () {
   return (

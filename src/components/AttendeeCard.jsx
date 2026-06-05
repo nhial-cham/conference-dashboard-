@@ -1,27 +1,37 @@
+import "../styles/AttendeeCard.css";
+
 function AttendeeCard({ 
     attendee,
     onToggleStatus,
 }
 ) {
     return (
-        <div className="card">
+        <div className="attendee-card">
 
             <h3>{attendee.name}</h3>
-            <p>{attendee.role}</p>
+            <p 
+            className="attendee-role">{attendee.role}</p>
 
-            <p>
+            <p className="attendee-status">
                 status:
                 {""}
                 <strong>
                     {
-                        attendeee. registered 
+                        attendee. registered 
                         ? "Registered" 
                         : "Cancelled"
                     }
                 </strong>
             </p>
-            <button onClick={() => onToggleStatus(attendee.id)}
-                >
+            <button 
+            className={`attendee-button   
+                ${attendee.registered 
+                ? "registered-button" 
+                : "cancelled-button"
+            }
+            `}
+            onClick={() => onToggleStatus(attendee.id)}
+            >
                 {attendee.registered 
                 ? "Cancel Registration" 
                 : "Register again"}
